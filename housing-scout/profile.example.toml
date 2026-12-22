@@ -1,0 +1,19 @@
+# Skopiuj jako profile.local.toml. Przykładowe wartości do zmiany.
+city = "Szczecin"
+districts = []                 # pusta lista obejmuje całe miasto
+transaction = "sale"           # sale lub rent (wtedy max_price to miesięczny najem)
+max_price = 700000
+min_area = 45
+rooms = [2, 3]
+preferences = "Cicha okolica, balkon, bez generalnego remontu. Uwzględnij koszty dodatkowe."
+fetch_limit = 40               # tyle najnowszych ofert pobierze Apify
+review_limit = 8               # tyle ofert maksymalnie oceni Claude
+max_apify_usd = 1.0            # limit jednego wyszukania Apify, bez kosztów innych usług
+
+[calls]
+enabled = false
+caller = ""                    # prawdziwe imię i nazwisko lub nazwa podmiotu
+min_score = 80
+daily_limit = 2
+scope = "numbers"              # tryb domyślny ogranicza kontakt do poniższej listy
+authorized_numbers = []        # polskie numery dopuszczone do rozmowy z AI

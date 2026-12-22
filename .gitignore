@@ -12,3 +12,16 @@ transcripts/
 
 # OS
 .DS_Store
+
+# Local runtime
+*.db*
+*.sqlite*
+__pycache__/
+.venv/
+.ruff_cache/
+.pytest_cache/
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+web/next-env.d.ts

@@ -1,0 +1,43 @@
+[project]
+name = "househunt"
+version = "0.1.0"
+description = "Claude finds good flats on Otodom and phones the sellers through ElevenLabs Agents"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.24",
+    "apify-client>=3",
+    "elevenlabs>=2.86",
+    "holidays>=0.111",
+    "phonenumbers>=9",
+    "pydantic>=2.14",
+    "pydantic-settings>=2",
+    "tzdata; sys_platform == 'win32'",
+]
+
+[project.scripts]
+househunt = "househunt.cli:main"
+
+[dependency-groups]
+dev = ["mypy>=2.5", "pytest>=9", "ruff>=0.17"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:The `__fields__` attribute:DeprecationWarning:elevenlabs"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"] # Polish text uses en dashes and typographic quotes
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]
+files = ["src"]
+mypy_path = "src"

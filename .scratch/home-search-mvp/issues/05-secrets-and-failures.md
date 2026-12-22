@@ -33,3 +33,11 @@ Bez researchu i prototypów, dopóki właściciel ich nie zleci.
 Decyzja jest w `docs/decisions.md`, a specyfikacja jest uzupełniona.
 
 ## Comments
+
+### 2026-12-22: propozycja z POC
+
+Tak działa kod na branchu `poc/search-and-call`. To propozycja, a nie decyzja: `docs/decisions.md` bez zmian.
+
+- **Sekrety:** `backend/.env`, wzór w `.env.example`. Dashboard mówi, czego brakuje.
+- **Awarie:** brak potwierdzenia połączenia kończy telefon bez ponawiania; nieudaną analizę można powtórzyć z zapisanej transkrypcji; przerwanie aplikacji w trakcie łączenia jest zgłaszane.
+- **Koszty:** limit 6 wyszukiwań i 12 stron na jedno szukanie oraz 6 minut na rozmowę. Miesięcznego limitu 200 zł aplikacja jeszcze nie pilnuje.

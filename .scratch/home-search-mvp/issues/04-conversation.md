@@ -40,3 +40,11 @@ Bez researchu, prototypów i telefonów, dopóki właściciel ich nie zleci.
 Decyzja jest w `docs/decisions.md`, a specyfikacja jest uzupełniona.
 
 ## Comments
+
+### 2026-12-22: propozycja z POC
+
+Tak działa kod na branchu `poc/search-and-call`. To propozycja, a nie decyzja: `docs/decisions.md` bez zmian.
+
+- **Prompt i powitanie:** `backend/home_search/agent_prompt.py`. Trzy pytania stałe i do czterech dobranych do Listingu; kupujący może je zmienić przed zatwierdzeniem.
+- Powitania nie da się przerwać, żeby informacja o AI zawsze wybrzmiała. Poczta głosowa: rozłączenie bez wiadomości.
+- Nie ma jeszcze 12 scenariuszy ani karty faktów (Q17).

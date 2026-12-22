@@ -1,0 +1,20 @@
+[project]
+name = "home-search"
+version = "0.1.0"
+description = "Finds homes for sale with Claude and phones Advertisers with ElevenLabs Agents"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.24,<3",
+    "elevenlabs>=2.86,<3",
+    "fastapi>=0.115",
+    "pydantic>=2.7,<3",
+    "python-dotenv>=1",
+    "uvicorn>=0.30",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

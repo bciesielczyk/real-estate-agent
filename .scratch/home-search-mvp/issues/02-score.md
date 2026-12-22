@@ -32,3 +32,12 @@ Bez researchu i prototypów, dopóki właściciel ich nie zleci.
 Decyzja jest w `docs/decisions.md`, a specyfikacja jest uzupełniona.
 
 ## Comments
+
+### 2026-12-22: propozycja z POC
+
+Tak działa kod na branchu `poc/search-and-call`. To propozycja, a nie decyzja: `docs/decisions.md` bez zmian.
+
+- **Claude:** dopasowanie 0-10, uzasadnienie i pytania do ogłoszeniodawcy. **Kod:** cena, wiek, budżet i werdykt `call` / `maybe` / `skip` (`backend/home_search/scoring.py`).
+- **Atrakcyjna cena:** co najmniej 5% poniżej mediany ceny za m² zebranych Listingów tego samego rodzaju; droga: ponad 10% powyżej. Przy mniej niż 5 podobnych: „nie wiadomo”.
+- **W miarę nowe:** do 30 dni. Brak daty nie obniża wyniku.
+- Progi są wstępne i do strojenia na 20 oznaczonych Listingach (Q16). Lepszym punktem odniesienia dla ceny może być RCN.

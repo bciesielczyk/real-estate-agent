@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Colours follow the Polish base map: telecom lines are orange, water is blue.
+   Orange therefore means one thing here: a phone line. */
+@theme {
+  --font-sans: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  --color-field: #eef3ef;
+  --color-sheet: #ffffff;
+  --color-ink: #15302a;
+  --color-quiet: #50655e;
+  --color-boundary: #b7c6be;
+  --color-line: #f28c1b;
+  --color-water: #0a5c9e;
+  --color-meadow: #cfe5d3;
+  --color-alert: #a3192e;
+}
+
+body {
+  background: var(--color-field);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-water);
+  outline-offset: 2px;
+}

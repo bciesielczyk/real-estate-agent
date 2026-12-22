@@ -31,3 +31,10 @@ Bez researchu, zakupów i zakładania kont, dopóki właściciel ich nie zleci. 
 Decyzja jest w `docs/decisions.md`, a specyfikacja jest uzupełniona.
 
 ## Comments
+
+### 2026-12-22: propozycja z POC
+
+Tak działa kod na branchu `poc/search-and-call`. To propozycja, a nie decyzja: `docs/decisions.md` bez zmian.
+
+- Kod korzysta z numeru Twilio dodanego w ElevenLabs. `setup_agent` wypisuje jego identyfikator.
+- Zakup i dokumenty zostają po stronie właściciela. Numeru jeszcze nie ma, więc połączenie nie było testowane.

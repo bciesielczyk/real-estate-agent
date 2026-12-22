@@ -12,3 +12,12 @@ transcripts/
 
 # OS
 .DS_Store
+
+# Tooling
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
